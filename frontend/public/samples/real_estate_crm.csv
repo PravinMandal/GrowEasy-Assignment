@@ -1,0 +1,4 @@
+Lead Created,Client,Email Address,Phone,Firm,City,State,Nation,Owner,Status,Source,Possession,Remarks,Description
+2026-05-13T14:20:48Z,John Doe,john.doe@example.com,+919876543210,GrowEasy Realty,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,meridian_tower,Dec 2026,Reschedule demo,Interested in tower A
+2026-05-13T14:25:30Z,Sarah Johnson,sarah.johnson@example.com,+919876543211,Tech Solutions,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,leads_on_demand,Ready,Busy this week,Asked for brochure
+2026-05-13T14:30:15Z,Orphan Lead,,,Nowhere Inc,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,sarjapur_plots,,No contact channels,Should skip

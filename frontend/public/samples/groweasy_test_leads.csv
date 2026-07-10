@@ -1,0 +1,13 @@
+created_time,full_name,email,phone_number,company_name,city,state,country,ad_name,lead_status,lead_owner,source_platform,notes,description
+2026-06-01 09:12:44,John Doe,john.doe@example.com;john.personal@gmail.com,+919876543210,GrowEasy Labs,Mumbai,Maharashtra,India,Spring Campaign,Interested,test@gmail.com,Facebook,"Client asked to reschedule demo, prefers WhatsApp",Interested in 3BHK tower inventory
+2026-06-01 09:25:10,Sarah Johnson,sarah.johnson@example.com,9876543211,Tech Solutions Pvt Ltd,Bangalore,Karnataka,India,Retargeting,No Answer,test@gmail.com,Google Ads,"Person was busy, try again next week",Wants product walkthrough
+2026-06-01 09:40:33,Rajesh Patel,rajesh.patel@example.com,+91 98765 43212,Startup Inc,Delhi,Delhi,India,Lookalike,Not Interested,test@gmail.com,Facebook,Not interested in our services,Budget mismatch
+2026-06-01 09:55:02,Priya Singh,priya.singh@example.com,919876543213,Enterprise Corp,Pune,Maharashtra,India,Spring Campaign,Won,test@gmail.com,Meridian Tower,"Deal closed, onboarding in progress",Possession Dec 2026
+2026-06-01 10:08:19,Amit Verma,amit.verma@example.com,9876500011 / 9876500012,Dual Contact Co,Hyderabad,Telangana,India,Lookalike,Follow Up,test@gmail.com,Eden Park,Has multiple contact numbers,Needs multi-user CRM seats
+2026-06-01 10:21:47,No Contact Person,,,Ghost LLC,Chennai,Tamil Nadu,India,Spring Campaign,Unknown,test@gmail.com,Facebook,Should be skipped - no email or phone,Broken form submission
+2026-06-01 10:35:16,Neha Kapoor,neha.kapoor@realtyplus.in,,+91-99887-76655,RealtyPlus Advisors,Gurgaon,Haryana,India,Plot Booking,Hot Lead,owner@realtyplus.in,sarjapur_plots,Site visit scheduled Saturday,Looking for villa inventory
+2026-06-01 10:48:52,Vikram Shah,vikram.shah@finorbit.com,vikram.alt@outlook.com,+919900112233,FinOrbit Wealth,Ahmedabad,Gujarat,India,Wealth Webinar,Busy,test@gmail.com,leads_on_demand,Call only after 7 PM,CRM for advisory firm
+2026-06-01 11:02:08,Orphan Lead,,,Nowhere Inc,Jaipur,Rajasthan,India,General Form,Bad Lead,test@gmail.com,varah_swamy,Should skip - missing contacts,Spam-like incomplete row
+2026-06-01 11:15:41,Ananya Iyer,ananya.iyer@healthbridge.care,reception@healthbridge.care,9876512345,HealthBridge Clinics,Kochi,Kerala,India,Health Expo,Converted,test@gmail.com,meridian_tower,"Closed for 2 clinics, needs onboarding",Patient lead CRM
+2026-06-01 11:29:05,Manish Reddy,manish.reddy@logixfleet.in,,9876598765,LogiX Fleet,Nagpur,Maharashtra,India,Fleet Digitize,Interested,test@gmail.com,Google Ads,Asked for API pricing,Logistics routing CRM
+2026-06-01 11:42:33,Pooja Nair,pooja.nair@eduspark.org,,+91 91234 56780,EduSpark Academy,Coimbatore,Tamil Nadu,India,EdTech Webinar,Follow Up,test@gmail.com,Eden Park,Prefers email follow-up,Student counselling CRM

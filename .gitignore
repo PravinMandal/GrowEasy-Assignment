@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Environment / secrets (never commit)
+.env
+.env.local
+.env.*.local
+!.env.example
+!**/.env.example
+!**/.env.local.example
+
+# Logs and runtime
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+backend-dev*.log
+frontend-dev*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Deploy / cache
+.vercel
+.turbo
+tmp/
+.cache/
+
+# Local test artifacts
+import-result.json
+bench-*.json
+e2e-*.json
+_*.json
+*.tmp
